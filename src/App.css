@@ -1,0 +1,168 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+button:hover {
+  color: black;
+  
+  cursor: pointer;
+}
+
+
+.amzn:hover{
+  cursor: pointer;
+}
+
+
+.flpkrt:hover{
+  cursor: pointer;
+}
+
+.nlogo{
+  cursor: pointer;
+  
+}
+
+
+.nav1:hover,.nav2:hover,.nav3:hover{
+  cursor: pointer;
+  color: red;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+*{
+  margin: 0;
+}
+
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  align-items: center;
+  height: 72px;
+  margin-bottom: 60px;
+
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  
+  gap: 34px;
+}
+
+button{
+  all: unset;
+  background-color: red;
+  padding: 6px 16px;
+  height: 32px;
+  margin-top: 10px;
+  margin-right: 10px;
+  color: white;
+  border-radius: 20px;
+}
+
+.herocontainer{
+  display: flex;
+  height: calc(100vh-72px);
+  align-items: center;
+  max-width: 1280;
+  height: calc(100vh-72px);
+  margin-left: 186px;
+  margin-right: 25px;
+}
+
+.container1{
+  display: flex;
+  flex-direction: column;
+  
+ 
+  
+}
+
+.herocontent{
+  font-weight: 800;
+  font-size: 108px;
+  line-height: 102px;
+  margin-bottom: 25px;
+}
+
+.para1{
+  margin-bottom: 5px;
+  max-width: 400px;
+  font-weight: 450;
+}
+
+.para2{
+  margin-bottom: 20px;
+}
+
+.buttonsection{
+display: flex;
+gap: 18px;
+}
+
+.btn1{
+  margin-bottom: 12px;
+  border-radius: 20px;
+}
+
+.btn2{
+  background-color: transparent;
+  border: 1px solid black;
+  color: black;
+  margin-bottom: 12px;
+  border-radius: 20px;
+}
+
+.btn2:hover{
+  color: red;
+}
+
+.amznflpkrt{
+  display: flex;
+  gap: 16px;
+}
+
+
+.shoeimg{
+  margin-top: 0px;
+  margin-bottom: 70px;
+  margin-right: 34px;
+}
+
+.shoemodel{
+  /* box-shadow: 11px -13px 40px rgba(121, 0, 0, 0.35); */
+  border-radius: 8px;
+filter: drop-shadow(24px 84px 0px rgba(121, 0, 0, 0.35));
+
+
+
+}
