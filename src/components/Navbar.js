@@ -6,7 +6,7 @@ export default function Navbar() {
     <div>
       <nav>
         <div className='navbar'>
-            <img className='nlogo' src="\images\nikelogo.png" height="42.45" width="76" alt="yoyo"></img>
+            <img className='nlogo' src="\images\nikelogo.png" height="42.45" width="76" alt="nike logo"></img>
         </div>
         <ul className='navbar'>
             <li className="nav1" href="#">Menu</li>
